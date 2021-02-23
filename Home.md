@@ -5,8 +5,9 @@
 
 2. Open "http://localhost:3000/user/index" PhotoSite URL in browser. This shows PhotoSite app's HOME page.
 Click on index #4 and it will open new page. This will shows images, comments posted with date & time.
-![](https://github.com/singhpayalcsu/PhotoSite/tree/main/screenshot/7.png)
-
+![screenshot image](screenshot/7.png)
+![screenshot image](screenshot/8.png)
+![screenshot image](screenshot/9.png)
 
 
 
@@ -208,5 +209,3 @@ Also on Left side selection panel select "Elastic IPs" to see details of Elastic
 
 
  
-
-
