@@ -5,9 +5,8 @@
 
 2. Open "http://localhost:3000/user/index" PhotoSite URL in browser. This shows PhotoSite app's HOME page.
 Click on index #4 and it will open new page. This will shows images, comments posted with date & time.
-<img src="https://github.com/singhpayalcsu/PhotoSite/tree/main/screenshot/7.png” >
-<img src="https://github.com/singhpayalcsu/PhotoSite/tree/main/screenshot/8.png” >
-<img src="https://github.com/singhpayalcsu/PhotoSite/tree/main/screenshot/9.png” >
+![](https://github.com/singhpayalcsu/PhotoSite/tree/main/screenshot/7.png)
+
 
 
 
