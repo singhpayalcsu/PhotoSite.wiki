@@ -25,8 +25,14 @@ EC2 instance support Elastic IP address so, that EC2 instance Start and Stop Ins
 This EC2 instance has image copy saved so, that when EC2 instance is under heavy load or has failure copy is this EC2 instance can be luanched for load balancing without need to PhotoSite Software deployment again and quickly.
 
 YouTube URL - https://www.youtube.com/watch?v=xsC_H4x3DqU
+
+
 GitHub Code Link - https://github.com/singhpayalcsu/PhotoSite
+
+
 GitHub Wiki Link - https://github.com/singhpayalcsu/PhotoSite/wiki
+
+
 
 ### Purpose
 
